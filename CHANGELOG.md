@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-27: scheduling around work
+
+- Intake now asks for the user's current work schedule and interview availability.
+- New behavior: check proposed interview times against shift, travel time and a buffer; draft (never send) replies offering workable windows; day-of logistics plan. Mirrored in the paid skill v0.3.3.
+
 ## 0.3.1 — 2026-10-29
 
 - Moved the installable skill package out of this public repository; it is now distributed as a paid download (GitHub Sponsors tier and the Agensi marketplace). The prompt, docs, demo and templates here remain free under CC BY-NC 4.0, and the 0.3.0 rule and documentation fixes stay in place.
