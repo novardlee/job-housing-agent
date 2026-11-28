@@ -19,6 +19,7 @@ This project grew out of a working personal workflow developed by its owner with
 - Includes an explicit [invitation watcher](docs/INVITATION_FUNCTION.md) covering email, Indeed messages, and ZipRecruiter messages.
 - Distinguishes new interview invitations from replies on existing employer threads.
 - Prepares full interview scripts and travel plans without inventing personal facts.
+- Plans interviews around your work schedule: checks each proposed time against your shift and travel time, drafts replies offering times that actually work, and gives a day-of plan (when to leave, route, what to bring).
 - Matches housing to job corridors, income, transport, and housing deadlines.
 - Retains corrections so later runs do not repeat earlier assistant mistakes.
 - Includes [career evaluation](docs/CAREER_EVALUATION.md) and an [Indeed/ZipRecruiter profile builder](docs/PROFILE_BUILDER.md).
